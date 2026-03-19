@@ -5,7 +5,7 @@ import toast, { Toaster } from 'react-hot-toast';
 // 🌟 YOUR CANDIDATE VAULT IMPORT (With correct folder path!)
 import CandidateDashboard from './Components/CandidateDashboard'; 
 
-const BASE_API_URL = "https://job-board-backend-3nij.onrender.com/api";
+const BASE_API_URL = "https://my-job-board.onrender.com/api";
 const API_URL = `${BASE_API_URL}/jobs`;
 
 const emptyJob = { title: '', company: '', location: '', salary: '', type: 'Full-time', applyUrl: '', description: '', logoUrl: '' };
